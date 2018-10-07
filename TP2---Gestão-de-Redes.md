@@ -1,3 +1,13 @@
+# TP2
+Este conteúdo refere-se ao Trabalho Prático 2, da disciplina de Gestão de redes do programa de pós-graduação em informática da UFPR.
+
+A seguir, instruções para reprodução e respostas para os três exercícios propostos.
+
+## Instruções de uso
+O repositório está divido em 3 partes, uma para cada exercício proposto. Dentro do diretório "datagrump" de cada exercício encontram-se os shell scripts exe1.sh, exe2.sh e exe3.sh. Escolha em cada um deles os valores a serem utilizados. Para o exe1 é possível definir tamanho de janela. Para o exe2 é possível definir o tamanho da janela inicial e os valores de alfa e beta (explicados mais adiante). Após executar o script, o resultado será salvo no(s) diretório(s) result_exe*.
+
+Para criação dos gráficos e tabelas, basta executar os scripts em python exe1.py, exe2.py e exe3.py.
+
 ## Exercı́cio de aquecimento A:
 
 Ao aumentar o tamanho da janela, obtém-se maior throughput, entretanto, aumenta-se também o atraso. Testes iniciais mostraram que um tamanho pequeno da janela, entre 10 e 15, maximiza a potência (relação taxa de transferência/atraso). Os testes iniciais mostraram também pouquíssima variação sobre o atraso obtido, algo em torno de 4 ms entre as execuções. Por este motivo, optou-se por executar 5 vezes a simulação para cada tamanho de janela selecionado e tomar sua média. Foram adotados os seguintes tamanhos: 
