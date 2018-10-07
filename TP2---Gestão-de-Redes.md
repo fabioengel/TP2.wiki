@@ -11,7 +11,7 @@ Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fi
 Na figura abaixo, o gráfico de barras relaciona a potência (transferência/atraso) com o número de janelas utilizado.
 
 ![](https://github.com/fabioengel/TP2/blob/master/fig2.png)
-Observe em melhor qualidade em:https://github.com/fabioengel/TP2/blob/master/fig2.png
+Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig2.png
 
 Percebe-se que ao utilizar os tamanhos fixos iguais a 12 ou 13 obtém-se maior nível de potência, 12.91.
  
