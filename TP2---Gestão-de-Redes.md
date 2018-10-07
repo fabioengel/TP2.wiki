@@ -14,8 +14,8 @@ Exercı́cio de aquecimento B:
 A lei de controle AIMD (Additive Increase Multiplicative Decrease) é um algoritmo de controle de congestionamento baseado em feedback. O controle de congestionamento do TCP é baseado na implementação deste algoritmo, utilizando uma janela e perdas de pacote como feedback de congestionamento. O emissor mantém uma janela de congestionamento o qual seu tamanho é o número de bytes que o emissor pode ter na rede a qualquer momento. O TCP ajusta o tamanho da janela de acordo com o AIMD, de modo que ao observar o congestionamento, por meio do esgotamento do timeout de pacote, reduz exponencialmente o tamanho da janela. Ao receber a confirmação do pacote (ACK) a janela é aumentada linearmente. Um conjunto de fluxos utilizando AIMD tende a convergir em relação ao uso do link. De maneira resumida, pode-se dizer que o AIMD opera deste modo:
 
 Seja j o tamanho da janela utilizado:
-	* Se uma confirmação de pacote (ACK) é recebida, então: j = j + alfa
-        *Se um pacote precisa ser reenviado devido a um esgotamento do tempo limite (timeout), j = j/beta
+* Se uma confirmação de pacote (ACK) é recebida, então: j = j + alfa
+* Se um pacote precisa ser reenviado devido a um esgotamento do tempo limite (timeout), j = j/beta
 
 Para avaliar o AIMD, utilizou-se distintos valores de alfa e beta, após alguns testes, verificou-se o impacto de sua utilização. Veja, por exemplo, os números a seguir:
 
