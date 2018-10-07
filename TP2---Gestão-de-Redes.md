@@ -1,5 +1,5 @@
 # TP2
-Este conteúdo refere-se ao Trabalho Prático 2, da disciplina de Gestão de redes do programa de pós-graduação em informática da UFPR.
+Este conteúdo refere-se ao Trabalho Prático 2 da disciplina de Gestão de Redes do Programa de Pós-Draduação em Informática da UFPR.
 
 A seguir, instruções para reprodução e respostas para os três exercícios propostos.
 
