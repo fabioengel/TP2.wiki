@@ -18,6 +18,8 @@ Seja j o tamanho da janela utilizado:
 
 Para avaliar o AIMD, utilizou-se distintos valores de alfa e beta, após alguns testes, verificou-se o impacto de sua utilização. Veja, por exemplo, os números a seguir:
 
+![](https://github.com/fabioengel/TP2/blob/master/tab1.png)
+
 Alfa Beta Throughput (Mbps) Atraso (ms) Potência
 1    1    5.03              56546.00    0.09
 1    2    0.45              105.00      4.29
