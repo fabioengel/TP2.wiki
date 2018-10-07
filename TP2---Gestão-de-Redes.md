@@ -48,3 +48,5 @@ Alfa Beta Throughput (Mbps) Atraso (ms) Potência
 3    8    0.66              103.00      6.41
 
 Para os testes com o AIMD, utilizou-se o valor 13 para o tamanho da janela inicial, tal valor representa o melhor resultado obtido quando mantém-se fixo o tamanho da janela.
+
+De modo incremental os valores de alfa e beta foram testados a fim de obter os valores que maximizam a potência. A seguir, demonstra-se os valores obtidos em uma execução. É preciso informar que nos testes estes valores variaram em cada execução.
