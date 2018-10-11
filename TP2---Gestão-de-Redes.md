@@ -57,7 +57,7 @@ No artigo são propostos dois modos distintos de operação:
 * No modo competitivo, delta é ajustado dinamicamente para corresponder à agressividade tipica de esquemas 
 "buffer-filling", ou seja, que preenchem todo o buffer.
 
-Delta corresponde a variável presente na função objetivo proposta. Esta variável determina o peso que se da ao delay comparado ao throughput, quanto maior seu valor, maior a preferência por atrasos menores.
+Delta corresponde a variável presente na função objetivo proposta. Esta variável determina o peso que se da ao delay comparado ao throughput, quanto maior seu valor, maior a preferência por atrasos menores. A seguir demonstra-se dois exemplos, o primeiro utilizando um valor baixo para delta (0.01) e o segundo um valor alto.
 
 Decisões:
 
