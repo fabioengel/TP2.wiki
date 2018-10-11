@@ -42,3 +42,27 @@ Para os testes com o AIMD, utilizou-se o valor 13 para o tamanho da janela inici
 De modo incremental os valores de alfa e beta foram testados a fim de se obter os valores que maximizam a potência. A seguir, demonstra-se, ordenadamente, os valores obtidos em uma execução. É preciso informar que em diferentes testes, estes valores podem apresentar uma leve variação.
 
 ![](https://github.com/fabioengel/TP2/blob/master/tab2.png)
+
+## Exercı́cio 3:
+
+Para o terceiro exercício foram pesquisados algoritmos de controle de congestionamento com o objetivo de maximizar a potência (throughput/delay). Dentre os artigos fornecido pelas professora da disciplina, o artigo "Copa: Practical Delay-Based Congestion Control for the Internet" [1], destacou-se por sua explicação clara do algoritmo proposto, denominado Copa, por seu objetivo condizer com o objetivo do trabalho e por apresentar bons resultados em redes sem fio. Por estes motivos, optou-se por sua utilização. Conforme descrito no artigo, o Copa incorpora três ideias:
+1 - Existência de uma taxa alvo, inversamente proporcional ao atraso de fila.
+2 - Atualização do tamanho da janela que pode movê-lo para cima ou para baixo.
+3 - Estratégia competitiva para competir bem com os fluxo de preenchimento de buffer.
+
+Como já mencionado anteriormente, o artigo explica detalhadamente o algoritmo Copa, recomenda-se, portanto, sua leitura. De modo resumido, Copa inicia em modo slow-start, o qual implica no baixo crescimento do tamanho de janela de congestionamento utilizado. O comportamento permanece até que a taxa de transmissão estimada ultrapasse um limiar, fazendo com que o tamanho da janela seja reduzido.
+
+No artigo são propostos dois modos distintos de operação:
+* No modo padrão, delta = 0.5;
+* No modo competitivo, delta é ajustado dinamicamente para corresponder à agressividade tipica de esquemas 
+"buffer-filling", ou seja, que preenchem todo o buffer.
+
+Delta corresponde a variável presente na função objetivo proposta. Esta variável determina o peso que se da ao delay comparado ao throughput, quanto maior seu valor, maior a preferência por atrasos menores.
+
+Decisões:
+
+Devido as dificuldades de implementação, foram necessárias algumas adaptações ao que encontra-se no artigo. Por exemplo, o valor de  RTT mínimo deve ser obtido por meio da observação de um longo período, entretanto, definiu-se na implementação que o RTT mínino é igual ao RTT obtido na confirmação dos pacotes.
+
+Referência
+
+[1] Venkat Arun and Hari Balakrishnan. 2018. Copa: Practical Delay-Based Congestion Control for the Internet. In Proceedings of the Applied Networking Research Workshop (ANRW '18). ACM, New York, NY, USA, 19-19. DOI: https://doi.org/10.1145/3232755.3232783
