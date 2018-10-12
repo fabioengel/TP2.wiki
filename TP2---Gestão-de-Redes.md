@@ -76,7 +76,7 @@ Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fi
 
 Decisões:
 
-Devido as dificuldades de implementação, foram necessárias algumas adaptações ao que encontra-se no artigo. Por exemplo, o valor de  RTT mínimo deve ser obtido por meio da observação de um longo período, entretanto, definiu-se na implementação que o RTT mínino é igual ao RTT obtido na confirmação dos pacotes.
+Devido as dificuldades de implementação, foram necessárias algumas adaptações ao que encontra-se no artigo. Por exemplo, o valor de  RTT mínimo deve ser obtido por meio da observação de um longo período, entretanto, definiu-se na implementação que o RTT mínino é igual ao menor RTT obtido na confirmação dos pacotes à media em que eles chegam.
 
 Referência
 
