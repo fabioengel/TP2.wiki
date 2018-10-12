@@ -69,6 +69,11 @@ Ao aumentar o valor de delta, reduz-se o valor de atraso, transmite-se menos, po
 ![](https://github.com/fabioengel/TP2/blob/master/fig4.png)
 Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig4.png
 
+O modo competitivo do algoritmo ajusta o valor de delta se encontra "competidores" no esquema "buffer-filling". Se o emissor estima a existência de uma fila "quase vazia" (atraso menor que 10% da taxa de oscilação dos últimos 4 RTTs) ele permanece no modo padrão, caso contrário, entra no modo competitivo (diminui delta). A implementação deste modo não apresentou ganho significante de potência. A figura abaixo mostra o resultado de 10 execuções do algoritmo neste modo.
+
+![](https://github.com/fabioengel/TP2/blob/master/fig5.png)
+Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig5.png
+
 Decisões:
 
 Devido as dificuldades de implementação, foram necessárias algumas adaptações ao que encontra-se no artigo. Por exemplo, o valor de  RTT mínimo deve ser obtido por meio da observação de um longo período, entretanto, definiu-se na implementação que o RTT mínino é igual ao RTT obtido na confirmação dos pacotes.
