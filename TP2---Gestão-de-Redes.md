@@ -57,7 +57,17 @@ No artigo são propostos dois modos distintos de operação:
 * No modo competitivo, delta é ajustado dinamicamente para corresponder à agressividade tipica de esquemas 
 "buffer-filling", ou seja, que preenchem todo o buffer.
 
-Delta corresponde a variável presente na função objetivo proposta. Esta variável determina o peso que se da ao delay comparado ao throughput, quanto maior seu valor, maior a preferência por atrasos menores. A seguir demonstra-se dois exemplos, o primeiro utilizando um valor baixo para delta (0.01) e o segundo um valor alto.
+Delta corresponde a variável presente na função objetivo proposta. Esta variável determina o peso que se da ao atraso comparado ao throughput, quanto maior seu valor, maior a preferência por atrasos menores. A seguir, são demonstrados exemplos.
+
+Utilizando um valor muito pequeno de delta, tal como 0.01 obtém-se amplo uso da largura de banda, entretanto, obtém-se também um alto valor de atraso. A figura abaixo, resultado de 10 execuções do algoritmo mostra este comportamento.
+
+![](https://github.com/fabioengel/TP2/blob/master/fig3.png)
+Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig3.png
+
+Ao aumentar o valor de delta, reduz-se o valor de atraso, transmite-se menos, porém o atraso também diminui. A figura abaixo também ilustra tal comportamento após 10 execuções utilizando o valor de delta igual a 0.5
+
+![](https://github.com/fabioengel/TP2/blob/master/fig4.png)
+Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig4.png
 
 Decisões:
 
