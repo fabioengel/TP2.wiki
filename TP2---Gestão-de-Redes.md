@@ -64,12 +64,12 @@ Utilizando um valor muito pequeno de delta, tal como 0.01 obtém-se amplo uso da
 ![](https://github.com/fabioengel/TP2/blob/master/fig3.png)
 Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig3.png
 
-Ao aumentar o valor de delta, reduz-se o valor de atraso, transmite-se menos, porém o atraso também diminui. A figura abaixo também ilustra tal comportamento após 30 execuções utilizando o valor de delta igual a 0.3.
+Ao aumentar o valor de delta, reduz-se o valor de atraso, transmite-se menos, porém o atraso também diminui. A figura abaixo também ilustra tal comportamento após 30 execuções utilizando o valor de delta igual a 0.3. O valor 0.5 também foi utilizado, porém, produziu um enorme número de erros na simulação ao elevar o atraso a até o programa travar.
 
 ![](https://github.com/fabioengel/TP2/blob/master/fig4.png)
 Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig4.png
 
-O modo competitivo do algoritmo ajusta o valor de delta se encontra "competidores" no esquema "buffer-filling". Se o emissor estima a existência de uma fila "quase vazia" (atraso menor que 10% da taxa de oscilação dos últimos 4 RTTs) ele permanece no modo padrão, caso contrário, entra no modo competitivo (diminui delta). A implementação deste modo apresentou um leve ganho comparado à utilização do delta padrão fixo. A figura abaixo mostra o resultado de 30 execuções do algoritmo neste modo.
+O modo competitivo do algoritmo ajusta o valor de delta se encontra "competidores" no esquema "buffer-filling". Se o emissor estima a existência de uma fila "quase vazia" (atraso menor que 10% da taxa de oscilação dos últimos 4 RTTs) ele permanece no modo padrão, caso contrário, entra no modo competitivo (diminui delta). A implementação deste modo não apresentou ganho comparado à utilização do delta padrão fixo. A figura abaixo mostra o resultado de 30 execuções do algoritmo neste modo. O artigo não detalha como é feito este ajuste, decremental ou não, talvez por isto não foi possível obter um resultado melhor.
 
 ![](https://github.com/fabioengel/TP2/blob/master/fig5.png)
 Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig5.png
@@ -77,6 +77,9 @@ Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fi
 Informação Adicional:
 
 Devido as dificuldades de implementação, foram necessárias algumas adaptações ao que encontra-se no artigo. Por exemplo, o valor de  RTT mínimo deve ser obtido por meio da observação de um longo período, entretanto, definiu-se na implementação que o RTT mínino é igual ao menor RTT obtido na confirmação dos pacotes à media em que eles chegam.
+No segundo modo utilizado do algoritmo, o valor de delta foi decrementado de acordo com alguns testes realizados, uma vez que o artigo não deixa claro como ser feito.
+
+Por fim, o melhor nível de potência obtido foi de 35.73, muito maior do que se ao utilizar um tamanho de janela fixo.
 
 Referência
 
