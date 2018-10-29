@@ -64,7 +64,7 @@ Utilizando um valor muito pequeno de delta, tal como 0.01 obtém-se amplo uso da
 ![](https://github.com/fabioengel/TP2/blob/master/fig3.png)
 Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig3.png
 
-Ao aumentar o valor de delta, reduz-se o valor de atraso, transmite-se menos, porém o atraso também diminui. A figura abaixo também ilustra tal comportamento após 30 execuções utilizando o valor de delta igual a 0.3. O valor 0.5 também foi utilizado, porém, produziu um enorme número de erros na simulação ao elevar o atraso a até o programa travar.
+Ao aumentar o valor de delta, reduz-se o valor de atraso, transmite-se menos, porém o atraso também diminui. A figura abaixo também ilustra tal comportamento após 30 execuções utilizando o valor de delta igual a 0.3. O valor 0.5 também foi utilizado, porém, produziu um enorme número de erros na simulação ao elevar o atraso até o programa travar.
 
 ![](https://github.com/fabioengel/TP2/blob/master/fig4.png)
 Observe em melhor qualidade em: https://github.com/fabioengel/TP2/blob/master/fig4.png
